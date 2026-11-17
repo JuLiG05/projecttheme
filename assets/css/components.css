@@ -39,3 +39,85 @@
 .projecttheme-image-slider .carousel-item img {
   object-fit: cover;
 }
+
+/*** Green event card ***/
+
+.green-card {
+  width: 100%;
+  max-width: 26.5rem;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 1rem;
+  background-color: var(--theme-color-primary);
+  color: var(--theme-color-background-primary);
+}
+
+.green-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.22;
+  object-fit: cover;
+}
+
+.green-card-body {
+  padding: 1rem 1.5rem 1.25rem;
+}
+
+.green-card-title {
+  margin: 0 0 0.25rem;
+  color: inherit;
+  font-family: var(--theme-font-body);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.green-card-description {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.green-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.green-card-date,
+.green-card-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.green-card-date {
+  background-color: rgb(255 250 242 / 35%);
+}
+
+.green-card-link {
+  flex-shrink: 0;
+  background-color: var(--theme-color-background-primary);
+  color: var(--theme-color-primary);
+}
+
+.green-card-link:hover,
+.green-card-link:focus {
+  color: var(--theme-color-primary);
+}
+
+@media (max-width: 575.98px) {
+  .green-card-body {
+    padding: 1rem;
+  }
+
+  .green-card-date,
+  .green-card-link {
+    font-size: 0.75rem;
+  }
+}

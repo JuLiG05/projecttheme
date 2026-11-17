@@ -81,6 +81,9 @@ while (have_rows('page_modules')) : the_row();
     case 'project_highlight':
       get_template_part('template-parts/flex/layout', 'project-highlight'); break;
 
+    case 'green':
+      get_template_part('template-parts/flex/layout', 'green'); break;
+
    case 'event_kachel':
       get_template_part('template-parts/flex/layout', 'event-kachel'); break;
   }
