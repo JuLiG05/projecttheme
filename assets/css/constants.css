@@ -1,0 +1,16 @@
+/*
+ * Constants
+ *
+ * Keep colors and reusable theme values here.
+ */
+:root {
+  --theme-color-background-primary: #FFFAF2;
+  --theme-color-background-secondary: #E24C8D;
+  --theme-color-background-tertiary: #546B41;
+  --theme-color-primary: #546B41;
+  --theme-color-secondary: #E24C8D;
+  --theme-transition: all 0.3s ease-in-out;
+
+  --theme-font-heading: "Luckiest Guy", Arial, sans-serif;
+  --theme-font-body: "futura-100", Arial, sans-serif;
+}
