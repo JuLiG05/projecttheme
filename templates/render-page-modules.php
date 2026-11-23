@@ -20,6 +20,11 @@ while (have_rows('page_modules')) : the_row();
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
   ];
 
+  if (get_row_layout() === 'footer') {
+    $opts['container'] = 'none';
+    $opts['padding_y'] = '';
+  }
+
   // Öffne Section-Hülle nur, wenn Helper existieren – sonst simple Wrapper
   if (function_exists('section_open')) {
     section_open($opts);
@@ -89,6 +94,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'events':
       get_template_part('template-parts/flex/layout', 'events'); break;
+
+    case 'footer':
+      get_template_part('template-parts/flex/layout', 'footer'); break;
 
     case 'pink':
       get_template_part('template-parts/flex/layout', 'pink'); break;

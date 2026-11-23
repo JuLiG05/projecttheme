@@ -58,11 +58,16 @@
 .intro-frame::before {
   position: absolute;
   z-index: 1;
-  top: 0;
-  right: 0;
-  width: min(100%, 26.5rem);
-  aspect-ratio: 424 / 471.33;
-  background-color: rgb(28 28 28 / 30%);
+  right: -9px;
+  bottom: 0;
+  width: min(1353px, calc(100% + 9px));
+  height: min(301px, 70%);
+  background: linear-gradient(
+    to bottom,
+    rgb(28 28 28 / 0%) 0%,
+    rgb(28 28 28 / 35%) 40%,
+    rgb(28 28 28 / 72%) 100%
+  );
   content: "";
 }
 
@@ -71,8 +76,10 @@
   z-index: 0;
   top: 0;
   right: 0;
-  width: min(100%, 26.5rem);
-  aspect-ratio: 424 / 471.33;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
   overflow: hidden;
 }
 
@@ -88,7 +95,7 @@
   position: relative;
   z-index: 2;
   width: 100%;
-  padding: 2.5rem 19.3% 2.5rem 2rem;
+  padding: 2.5rem 2rem;
 }
 
 .intro-frame-copy {
@@ -440,5 +447,123 @@
 @media (max-width: 575.98px) {
   .events-grid {
     grid-template-columns: 1fr;
+  }
+}
+
+/*** Footer module ***/
+
+.footer-module {
+  display: flex;
+  width: 100%;
+  min-height: 468px;
+  box-sizing: border-box;
+  padding: 32px;
+  background-color: #546B41;
+  color: #FFFAF2;
+}
+
+.footer-module-inner {
+  display: grid;
+  width: 100%;
+  max-width: 1376px;
+  grid-template-columns: minmax(150px, 1fr) minmax(0, 4fr);
+  align-content: start;
+  gap: 48px;
+  margin-inline: auto;
+}
+
+.footer-module-brand-area {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.footer-module-brand {
+  border-radius: 999px;
+  padding: 3px 8px;
+  background-color: #E24C8D;
+  color: #FFFAF2;
+  font-family: var(--theme-font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.footer-module-brand:hover,
+.footer-module-brand:focus {
+  color: #FFFAF2;
+}
+
+.footer-module-social {
+  display: inline-flex;
+  width: 24px;
+  height: 24px;
+  color: #FFFAF2;
+}
+
+.footer-module-social svg {
+  width: 100%;
+  height: 100%;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+
+.footer-module-social .footer-module-social-dot {
+  fill: currentColor;
+  stroke: none;
+}
+
+.footer-module-nav {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.footer-module-heading {
+  margin: 0 0 10px;
+  color: inherit;
+  font-family: var(--theme-font-body);
+  font-size: 0.75rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.footer-module-links {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer-module-links a {
+  color: inherit;
+  font-size: 0.75rem;
+  line-height: 1.35;
+}
+
+.footer-module-links a:hover,
+.footer-module-links a:focus {
+  color: #E24C8D;
+}
+
+@media (max-width: 767.98px) {
+  .footer-module-inner {
+    grid-template-columns: 1fr;
+    gap: 32px;
+  }
+
+  .footer-module-nav {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 24px 16px;
+  }
+}
+
+@media (max-width: 399.98px) {
+  .footer-module {
+    padding: 24px 16px;
   }
 }
