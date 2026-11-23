@@ -87,6 +87,9 @@ while (have_rows('page_modules')) : the_row();
     case 'green':
       get_template_part('template-parts/flex/layout', 'green'); break;
 
+    case 'events':
+      get_template_part('template-parts/flex/layout', 'events'); break;
+
     case 'pink':
       get_template_part('template-parts/flex/layout', 'pink'); break;
 
