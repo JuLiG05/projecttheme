@@ -6,13 +6,15 @@ $heading_tag = apply_filters('theme_intro_heading_tag', 'h1');
 ?>
 <div class="intro-frame">
   <?php if ($image_id): ?>
-    <?php echo wp_get_attachment_image($image_id, 'full', false, [
-      'class' => 'intro-frame-image',
-      'alt' => '',
-      'aria-hidden' => 'true',
-      'loading' => 'lazy',
-      'decoding' => 'async',
-    ]); ?>
+    <div class="intro-frame-image-wrap">
+      <?php echo wp_get_attachment_image($image_id, 'full', false, [
+        'class' => 'intro-frame-image',
+        'alt' => '',
+        'aria-hidden' => 'true',
+        'loading' => 'lazy',
+        'decoding' => 'async',
+      ]); ?>
+    </div>
   <?php endif; ?>
 
   <div class="intro-frame-content">

@@ -58,15 +58,26 @@
 .intro-frame::before {
   position: absolute;
   z-index: 1;
-  inset: 0;
+  top: 0;
+  right: 0;
+  width: min(100%, 26.5rem);
+  aspect-ratio: 424 / 471.33;
   background-color: rgb(28 28 28 / 30%);
   content: "";
 }
 
-.intro-frame-image {
+.intro-frame-image-wrap {
   position: absolute;
   z-index: 0;
-  inset: 0;
+  top: 0;
+  right: 0;
+  width: min(100%, 26.5rem);
+  aspect-ratio: 424 / 471.33;
+  overflow: hidden;
+}
+
+.intro-frame-image {
+  display: block;
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -196,6 +207,88 @@
 
   .green-card-date,
   .green-card-link {
+    font-size: 0.75rem;
+  }
+}
+
+/*** Pink card ***/
+
+.pink-card {
+  width: 100%;
+  max-width: 26.5rem;
+  margin-inline: auto;
+  overflow: hidden;
+  border-radius: 1rem;
+  background-color: var(--theme-color-secondary);
+  color: var(--theme-color-background-primary);
+}
+
+.pink-card-image {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1.22;
+  object-fit: cover;
+}
+
+.pink-card-body {
+  padding: 1rem 1.5rem 1.25rem;
+}
+
+.pink-card-title {
+  margin: 0 0 0.25rem;
+  color: inherit;
+  font-family: var(--theme-font-body);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pink-card-description {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  line-height: 1.2;
+}
+
+.pink-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.pink-card-date,
+.pink-card-link {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.pink-card-date {
+  background-color: rgb(255 250 242 / 35%);
+}
+
+.pink-card-link {
+  flex-shrink: 0;
+  background-color: var(--theme-color-background-primary);
+  color: var(--theme-color-secondary);
+}
+
+.pink-card-link:hover,
+.pink-card-link:focus {
+  color: var(--theme-color-secondary);
+}
+
+@media (max-width: 575.98px) {
+  .pink-card-body {
+    padding: 1rem;
+  }
+
+  .pink-card-date,
+  .pink-card-link {
     font-size: 0.75rem;
   }
 }

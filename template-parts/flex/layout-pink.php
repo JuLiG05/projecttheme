@@ -1,0 +1,48 @@
+<?php
+$image_id    = get_sub_field('image');
+$title       = get_sub_field('title');
+$description = get_sub_field('description');
+$date        = get_sub_field('date');
+$link        = get_sub_field('button_link');
+
+$link_url    = is_array($link) && !empty($link['url']) ? $link['url'] : '';
+$link_title  = is_array($link) && !empty($link['title']) ? $link['title'] : '';
+$link_target = is_array($link) && !empty($link['target']) ? $link['target'] : '_self';
+$link_rel    = $link_target === '_blank' ? 'noopener noreferrer' : '';
+?>
+<article class="pink-card">
+  <?php if ($image_id): ?>
+    <?php echo wp_get_attachment_image($image_id, 'large', false, [
+      'class' => 'pink-card-image',
+      'loading' => 'lazy',
+      'decoding' => 'async',
+    ]); ?>
+  <?php endif; ?>
+
+  <div class="pink-card-body">
+    <?php if ($title): ?>
+      <h2 class="pink-card-title"><?php echo esc_html($title); ?></h2>
+    <?php endif; ?>
+
+    <?php if ($description): ?>
+      <p class="pink-card-description"><?php echo nl2br(esc_html($description)); ?></p>
+    <?php endif; ?>
+
+    <?php if ($date || $link_url): ?>
+      <div class="pink-card-footer">
+        <?php if ($date): ?>
+          <span class="pink-card-date"><?php echo esc_html($date); ?></span>
+        <?php endif; ?>
+
+        <?php if ($link_url): ?>
+          <a class="pink-card-link"
+             href="<?php echo esc_url($link_url); ?>"
+             target="<?php echo esc_attr($link_target); ?>"
+             rel="<?php echo esc_attr($link_rel); ?>">
+            <?php echo esc_html($link_title ?: __('Infos', 'projecttheme')); ?>
+          </a>
+        <?php endif; ?>
+      </div>
+    <?php endif; ?>
+  </div>
+</article>
