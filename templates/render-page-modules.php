@@ -20,7 +20,7 @@ while (have_rows('page_modules')) : the_row();
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
   ];
 
-  if (get_row_layout() === 'footer') {
+  if (in_array(get_row_layout(), ['footer', 'desktop'], true)) {
     $opts['container'] = 'none';
     $opts['padding_y'] = '';
   }
@@ -43,6 +43,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'intro_frame':
       get_template_part('template-parts/flex/layout', 'intro-frame'); break;
+
+    case 'text':
+      get_template_part('template-parts/flex/layout', 'text'); break;
 
     case 'text_1col':
       get_template_part('template-parts/flex/layout', 'text-1col'); break;
@@ -97,6 +100,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'footer':
       get_template_part('template-parts/flex/layout', 'footer'); break;
+
+    case 'desktop':
+      get_template_part('template-parts/flex/layout', 'desktop'); break;
 
     case 'pink':
       get_template_part('template-parts/flex/layout', 'pink'); break;

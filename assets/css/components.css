@@ -5,6 +5,38 @@
   display: block;
 }
 
+.text-panel {
+  display: flex;
+  width: min(1351px, 100%);
+  min-height: 224px;
+  box-sizing: border-box;
+  margin-left: auto;
+  padding: 69px 62px;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  border-radius: 40px 0 0 40px;
+  background-color: #99AD7A;
+  color: #FFFAF2;
+  font-family: var(--theme-font-body);
+}
+
+.text-panel-content {
+  width: 100%;
+}
+
+.text-panel-content > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767.98px) {
+  .text-panel {
+    min-height: 0;
+    padding: 2rem 1.5rem;
+    border-radius: 2rem 0 0 2rem;
+  }
+}
+
 /*** Button ***/
 
 .btn-primary,
@@ -451,6 +483,43 @@
 }
 
 /*** Footer module ***/
+
+.desktop-module {
+  display: flex;
+  width: 100%;
+  max-width: 1376px;
+  min-height: 276px;
+  box-sizing: border-box;
+  margin-inline: auto;
+  padding: 27px 32px 160px;
+  border-top: 5px solid #FFFAF2;
+  background-color: #546B41;
+  color: #FFFAF2;
+}
+
+.desktop-module .footer-module-inner {
+  max-width: none;
+  gap: 16px;
+}
+
+.desktop-module .footer-module-nav {
+  gap: 16px;
+}
+
+.desktop-module .footer-module-heading {
+  margin-bottom: 4px;
+  font-size: 0.625rem;
+  line-height: 1.2;
+}
+
+.desktop-module .footer-module-links {
+  gap: 2px;
+}
+
+.desktop-module .footer-module-links a {
+  font-size: 0.625rem;
+  line-height: 1.2;
+}
 
 .footer-module {
   display: flex;
