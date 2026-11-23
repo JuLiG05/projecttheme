@@ -20,7 +20,7 @@ while (have_rows('page_modules')) : the_row();
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
   ];
 
-  if (in_array(get_row_layout(), ['footer', 'desktop'], true)) {
+  if (in_array(get_row_layout(), ['footer', 'desktop', 'pink'], true)) {
     $opts['container'] = 'none';
     $opts['padding_y'] = '';
   }

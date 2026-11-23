@@ -253,82 +253,130 @@
 /*** Pink card ***/
 
 .pink-card {
+  display: flex;
   width: 100%;
-  max-width: 26.5rem;
+  max-width: 83.6875rem;
+  min-height: 36.5rem;
   margin-inline: auto;
+  gap: 10px;
   overflow: hidden;
-  border-radius: 1rem;
+  border-radius: 27px;
   background-color: var(--theme-color-secondary);
   color: var(--theme-color-background-primary);
+}
+
+.pink-card-media {
+  order: 2;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 36.5rem;
 }
 
 .pink-card-image {
   display: block;
   width: 100%;
-  aspect-ratio: 1.22;
+  height: 100%;
+  min-height: 36.5rem;
   object-fit: cover;
 }
 
 .pink-card-body {
-  padding: 1rem 1.5rem 1.25rem;
+  order: 1;
+  display: flex;
+  flex: 1 1 0;
+  min-width: 0;
+  min-height: 36.5rem;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 36px;
+  padding: 48px;
+}
+
+.pink-card-copy {
+  align-self: stretch;
 }
 
 .pink-card-title {
-  margin: 0 0 0.25rem;
+  margin: 0 0 1rem;
   color: inherit;
   font-family: var(--theme-font-body);
-  font-size: 1.5rem;
+  font-size: 2.25rem;
   font-weight: 700;
-  line-height: 1.2;
+  line-height: 1.33;
 }
 
 .pink-card-description {
-  margin: 0 0 0.75rem;
-  font-size: 1rem;
-  line-height: 1.2;
+  margin: 0;
+  font-family: var(--theme-font-body);
+  font-size: 1.5rem;
+  line-height: 1.35;
 }
 
-.pink-card-footer {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 0.5rem;
-}
-
-.pink-card-date,
 .pink-card-link {
   display: inline-flex;
-  align-items: center;
-  border-radius: 999px;
-  padding: 0.25rem 0.75rem;
-  font-size: 0.875rem;
-  font-weight: 700;
-  line-height: 1.2;
-}
-
-.pink-card-date {
-  background-color: rgb(255 250 242 / 35%);
-}
-
-.pink-card-link {
+  width: 76px;
+  height: 72px;
+  box-sizing: border-box;
   flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  padding: 12px;
+  border: 1px solid var(--theme-color-background-primary);
+  border-radius: 12px;
   background-color: var(--theme-color-background-primary);
-  color: var(--theme-color-secondary);
+  color: var(--theme-color-primary);
 }
 
 .pink-card-link:hover,
 .pink-card-link:focus {
-  color: var(--theme-color-secondary);
+  color: var(--theme-color-primary);
 }
 
-@media (max-width: 575.98px) {
-  .pink-card-body {
-    padding: 1rem;
+.pink-card-link svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.5;
+}
+
+@media (max-width: 767.98px) {
+  .pink-card {
+    flex-direction: column;
+    gap: 0;
+    min-height: 0;
   }
 
-  .pink-card-date,
-  .pink-card-link {
-    font-size: 0.75rem;
+  .pink-card-media {
+    order: 1;
+    flex: none;
+    width: 100%;
+    min-height: 0;
+    aspect-ratio: 1.5;
+  }
+
+  .pink-card-image {
+    height: 100%;
+    min-height: 0;
+  }
+
+  .pink-card-body {
+    order: 2;
+    flex: none;
+    min-height: 0;
+    gap: 24px;
+    padding: 2rem 1.5rem;
+  }
+
+  .pink-card-title {
+    font-size: 1.75rem;
+  }
+
+  .pink-card-description {
+    font-size: 1rem;
   }
 }
 

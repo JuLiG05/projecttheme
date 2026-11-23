@@ -1800,27 +1800,6 @@
                             "new_lines": "br"
                         },
                         {
-                            "key": "field_pink_date",
-                            "label": "Date",
-                            "name": "date",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "Enter a date or date range as it should appear on the card.",
-                            "required": 1,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "",
-                            "maxlength": "",
-                            "allow_in_bindings": 0,
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
                             "key": "field_pink_button_link",
                             "label": "Button Link",
                             "name": "button_link",
@@ -2491,5 +2470,5 @@
             "json"
         ]
     },
-    "modified": 1795447589
+    "modified": 1795448959
 }
