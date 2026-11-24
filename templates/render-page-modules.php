@@ -20,9 +20,12 @@ while (have_rows('page_modules')) : the_row();
     'show_on'    => get_sub_field('show-on') ?: 'everywhere',
   ];
 
-  if (in_array(get_row_layout(), ['footer', 'desktop', 'pink'], true)) {
+  if (in_array(get_row_layout(), ['footer', 'desktop', 'pink', 'formular'], true)) {
     $opts['container'] = 'none';
     $opts['padding_y'] = '';
+  }
+  if (get_row_layout() === 'kachel_gruen') {
+    $opts['container'] = 'none';
   }
 
   // Öffne Section-Hülle nur, wenn Helper existieren – sonst simple Wrapper
@@ -95,6 +98,9 @@ while (have_rows('page_modules')) : the_row();
     case 'green':
       get_template_part('template-parts/flex/layout', 'green'); break;
 
+    case 'kachel_gruen':
+      get_template_part('template-parts/flex/layout', 'kachel-gruen'); break;
+
     case 'events':
       get_template_part('template-parts/flex/layout', 'events'); break;
 
@@ -103,6 +109,9 @@ while (have_rows('page_modules')) : the_row();
 
     case 'desktop':
       get_template_part('template-parts/flex/layout', 'desktop'); break;
+
+    case 'formular':
+      get_template_part('template-parts/flex/layout', 'formular'); break;
 
     case 'pink':
       get_template_part('template-parts/flex/layout', 'pink'); break;

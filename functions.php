@@ -32,6 +32,10 @@ include( 'configure/acf.php' );
 
 include( 'configure/plugins.php' );
 
+// FORMULAR
+
+include( 'configure/form-handler.php' );
+
 // HOOKS ADMIN
 
 if(is_admin()) {

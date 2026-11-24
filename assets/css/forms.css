@@ -1,5 +1,139 @@
-/*
- * Forms
- *
- * Add form-specific theme styles here.
- */
+.formular-card {
+  display: flex;
+  width: min(100%, 84.5625rem);
+  min-height: 42.625rem;
+  margin-inline: auto;
+  box-sizing: border-box;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 20px;
+  padding: 70px clamp(24px, 11.9vw, 161px);
+  border-radius: 40px;
+  background-color: #99AD7A;
+  color: var(--theme-color-primary);
+}
+
+.formular-heading {
+  margin: 0;
+  color: inherit;
+  font-family: var(--theme-font-body);
+}
+
+.formular-form,
+.formular-fields {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.formular-fields {
+  gap: 20px;
+}
+
+.formular-row {
+  display: grid;
+  min-height: 116px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 49px;
+}
+
+.formular-field {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 8px;
+  background-color: var(--theme-color-background-primary);
+}
+
+.formular-field input,
+.formular-field textarea {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 116px;
+  box-sizing: border-box;
+  padding: 24px 28px;
+  border: 0;
+  border-radius: inherit;
+  outline-offset: -3px;
+  background: transparent;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body);
+  font-size: 1.125rem;
+}
+
+.formular-field textarea {
+  min-height: 220px;
+  resize: vertical;
+}
+
+.formular-field input::placeholder,
+.formular-field textarea::placeholder {
+  color: var(--theme-color-primary);
+  opacity: 1;
+}
+
+.formular-message-field {
+  display: flex;
+  min-height: 220px;
+  flex: 1;
+}
+
+.formular-message-field textarea {
+  min-height: 100%;
+}
+
+.formular-submit {
+  min-height: 39px;
+  padding: 8px 20px;
+  border: 0;
+  background-color: var(--theme-color-primary);
+  color: var(--theme-color-background-primary);
+  cursor: pointer;
+  font-family: var(--theme-font-body);
+  font-size: 1rem;
+}
+
+.formular-submit:hover,
+.formular-submit:focus-visible {
+  background-color: #405333;
+}
+
+.formular-status {
+  margin: 0;
+  font-family: var(--theme-font-body);
+}
+
+.formular-status.is-error {
+  color: #7A1D38;
+}
+
+.formular-honeypot,
+.formular-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 767.98px) {
+  .formular-card {
+    width: 100%;
+    min-height: 0;
+    padding: 2rem 1.5rem;
+    border-radius: 24px;
+  }
+
+  .formular-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .formular-message-field,
+  .formular-field textarea {
+    min-height: 220px;
+  }
+}
