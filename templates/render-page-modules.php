@@ -110,6 +110,9 @@ while (have_rows('page_modules')) : the_row();
     case 'desktop':
       get_template_part('template-parts/flex/layout', 'desktop'); break;
 
+    case 'nav':
+      get_template_part('template-parts/flex/layout', 'nav'); break;
+
     case 'formular':
       get_template_part('template-parts/flex/layout', 'formular'); break;
 
