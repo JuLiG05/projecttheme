@@ -113,6 +113,10 @@ while (have_rows('page_modules')) : the_row();
     case 'formular':
       get_template_part('template-parts/flex/layout', 'formular'); break;
 
+    case 'frame3':
+    case 'frame_3':
+      get_template_part('template-parts/flex/layout', 'frame3'); break;
+
     case 'pink':
       get_template_part('template-parts/flex/layout', 'pink'); break;
 

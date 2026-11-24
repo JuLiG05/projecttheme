@@ -830,3 +830,201 @@
     padding: 24px 16px;
   }
 }
+
+/*** Frame 3 ***/
+
+.frame3 {
+  width: 100%;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body);
+}
+
+.frame3-copy {
+  margin: 0 0 2.5rem;
+  font-size: clamp(1.25rem, 2vw, 1.5rem);
+  line-height: 1.45;
+}
+
+.frame3-copy p {
+  margin: 0 0 1.25rem;
+}
+
+.frame3-copy p:last-child {
+  margin-bottom: 0;
+}
+
+.frame3-copy strong,
+.frame3-copy b,
+.frame3-copy em,
+.frame3-copy i,
+.frame3-banner {
+  color: var(--theme-color-secondary);
+}
+
+.frame3-banner {
+  display: flex;
+  min-height: 7.5rem;
+  box-sizing: border-box;
+  align-items: center;
+  justify-content: center;
+  margin: 0 0 2rem;
+  border-radius: 2.5rem;
+  background-color: var(--theme-color-secondary);
+  color: var(--theme-color-background-primary);
+  font-size: clamp(1.5rem, 3vw, 2.25rem);
+  font-weight: 700;
+  line-height: 1.2;
+  text-align: center;
+  padding: 1.25rem 2.5rem;
+  white-space: pre-line;
+}
+
+.frame3-form-card {
+  display: flex;
+  width: 100%;
+  min-height: 42.625rem;
+  box-sizing: border-box;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 4.375rem clamp(1.5rem, 11.9vw, 10.0625rem);
+  border-radius: 2.5rem;
+  background-color: #99AD7A;
+  color: var(--theme-color-primary);
+}
+
+.frame3-form-heading {
+  margin: 0;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body);
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.frame3-form,
+.frame3-fields {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+  flex-direction: column;
+}
+
+.frame3-fields {
+  gap: 1.25rem;
+}
+
+.frame3-row {
+  display: grid;
+  min-height: 7.25rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 3.0625rem;
+}
+
+.frame3-field {
+  min-width: 0;
+  overflow: hidden;
+  border-radius: 0.5rem;
+  background-color: var(--theme-color-background-primary);
+}
+
+.frame3-field input,
+.frame3-field textarea {
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-height: 7.25rem;
+  box-sizing: border-box;
+  padding: 1.5rem 1.75rem;
+  border: 0;
+  border-radius: inherit;
+  outline-offset: -3px;
+  background: transparent;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-body);
+  font-size: 1.125rem;
+}
+
+.frame3-field textarea {
+  min-height: 13.75rem;
+  resize: vertical;
+}
+
+.frame3-field input::placeholder,
+.frame3-field textarea::placeholder {
+  color: var(--theme-color-primary);
+  opacity: 1;
+}
+
+.frame3-message-field {
+  display: flex;
+  min-height: 13.75rem;
+  flex: 1;
+}
+
+.frame3-message-field textarea {
+  min-height: 100%;
+}
+
+.frame3-submit {
+  min-height: 2.4375rem;
+  align-self: flex-start;
+  padding: 0.5rem 1.25rem;
+  border: 0;
+  background-color: var(--theme-color-primary);
+  color: var(--theme-color-background-primary);
+  cursor: pointer;
+  font-family: var(--theme-font-body);
+  font-size: 1rem;
+}
+
+.frame3-submit:hover,
+.frame3-submit:focus-visible {
+  background-color: #405333;
+}
+
+.frame3-status {
+  margin: 0;
+}
+
+.frame3-status.is-error {
+  color: #7A1D38;
+}
+
+.frame3-honeypot,
+.frame3-visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 767.98px) {
+  .frame3-copy {
+    font-size: 1.125rem;
+  }
+
+  .frame3-banner {
+    min-height: 7rem;
+    border-radius: 1.5rem;
+    padding: 1.5rem 1.25rem;
+  }
+
+  .frame3-form-card {
+    min-height: 0;
+    padding: 2rem 1.5rem;
+    border-radius: 1.5rem;
+  }
+
+  .frame3-row {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .frame3-message-field,
+  .frame3-field textarea {
+    min-height: 13.75rem;
+  }
+}
