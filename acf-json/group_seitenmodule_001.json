@@ -227,7 +227,7 @@
                             "aria-label": "",
                             "type": "wysiwyg",
                             "instructions": "",
-                            "required": 1,
+                            "required": 0,
                             "conditional_logic": 0,
                             "wrapper": {
                                 "width": "",
@@ -1672,27 +1672,6 @@
                             "new_lines": "br"
                         },
                         {
-                            "key": "field_green_date",
-                            "label": "Date",
-                            "name": "date",
-                            "aria-label": "",
-                            "type": "text",
-                            "instructions": "Enter a date or date range as it should appear on the card.",
-                            "required": 1,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "default_value": "",
-                            "maxlength": "",
-                            "allow_in_bindings": 0,
-                            "placeholder": "",
-                            "prepend": "",
-                            "append": ""
-                        },
-                        {
                             "key": "field_green_button_link",
                             "label": "Button Link",
                             "name": "button_link",
@@ -2745,6 +2724,157 @@
                     "acfe_flexible_settings_size": false,
                     "acfe_flexible_modal_edit_size": false
                 },
+                "layout_filter": {
+                    "key": "layout_filter",
+                    "name": "filter",
+                    "label": "Filter",
+                    "display": "block",
+                    "sub_fields": [
+                        {
+                            "key": "field_filter_title",
+                            "label": "Title",
+                            "name": "title",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_filter_all_label",
+                            "label": "All Label",
+                            "name": "all_label",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "Alle",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": "Alle",
+                            "prepend": "",
+                            "append": ""
+                        },
+                        {
+                            "key": "field_filter_items",
+                            "label": "Filter Options",
+                            "name": "items",
+                            "aria-label": "",
+                            "type": "repeater",
+                            "instructions": "",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Filter hinzufügen",
+                            "collapsed": "",
+                            "sub_fields": [
+                                {
+                                    "key": "field_filter_item_label",
+                                    "label": "Label",
+                                    "name": "label",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_filter_items"
+                                },
+                                {
+                                    "key": "field_filter_item_category",
+                                    "label": "Category Value",
+                                    "name": "category",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "Must match the category stored on the items being filtered.",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_filter_items"
+                                }
+                            ],
+                            "acfe_repeater_stylised_button": 0
+                        },
+                        {
+                            "key": "field_filter_target",
+                            "label": "Target Selector",
+                            "name": "target",
+                            "aria-label": "",
+                            "type": "text",
+                            "instructions": "Optional CSS selector for the grid or list to filter, for example .events-grid.",
+                            "required": 0,
+                            "conditional_logic": 0,
+                            "wrapper": {
+                                "width": "",
+                                "class": "",
+                                "id": ""
+                            },
+                            "default_value": "",
+                            "maxlength": "",
+                            "allow_in_bindings": 0,
+                            "placeholder": ".events-grid",
+                            "prepend": "",
+                            "append": ""
+                        }
+                    ],
+                    "min": "",
+                    "max": "",
+                    "acfe_flexible_category": [
+                        "Interaktive Elemente"
+                    ],
+                    "acfe_flexible_render_template": false,
+                    "acfe_flexible_render_style": false,
+                    "acfe_flexible_render_script": false,
+                    "acfe_flexible_thumbnail": false,
+                    "acfe_flexible_settings": false,
+                    "acfe_flexible_settings_size": false,
+                    "acfe_flexible_modal_edit_size": false
+                },
                 "layout_frame3": {
                     "key": "layout_frame3",
                     "name": "frame3",
@@ -2951,5 +3081,5 @@
             "json"
         ]
     },
-    "modified": 1795509097
+    "modified": 1795512954
 }

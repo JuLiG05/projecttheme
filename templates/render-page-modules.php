@@ -125,6 +125,9 @@ while (have_rows('page_modules')) : the_row();
 
    case 'event_kachel':
       get_template_part('template-parts/flex/layout', 'event-kachel'); break;
+
+   case 'filter':
+     get_template_part('template-parts/flex/layout', 'filter'); break;
   }
 
   if (function_exists('section_close')) {

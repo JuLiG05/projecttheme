@@ -33,4 +33,33 @@ document.addEventListener('DOMContentLoaded', () => {
 			});
 		});
 	});
+
+	document.querySelectorAll('.projecttheme-filter').forEach((filter) => {
+		filter.addEventListener('click', (event) => {
+			const button = event.target.closest('.projecttheme-filter-button');
+			if (!button) return;
+
+			filter.querySelectorAll('.projecttheme-filter-button').forEach((item) => {
+				const active = item === button;
+				item.classList.toggle('is-active', active);
+				item.setAttribute('aria-pressed', active ? 'true' : 'false');
+			});
+
+			const category = button.dataset.filterCategory || '';
+			let grid = null;
+			const targetSelector = filter.dataset.filterTarget;
+
+			if (targetSelector) {
+				grid = document.querySelector(targetSelector);
+			} else {
+				grid = filter.parentElement?.querySelector('.events-grid');
+			}
+			if (!grid) return;
+
+			grid.querySelectorAll('[data-event-category], [data-filter-category]').forEach((item) => {
+				const itemCategory = item.dataset.eventCategory ?? item.dataset.filterCategory ?? '';
+				item.hidden = category !== '' && itemCategory !== category;
+			});
+		});
+	});
 });

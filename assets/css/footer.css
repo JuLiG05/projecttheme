@@ -1,29 +1,112 @@
-/*
- * Footer
- */
-footer {
-  background-color: var(--theme-color-secondary);
+#colophon {
+  box-sizing: border-box;
+  width: min(100%, 1376px);
+  min-height: 276px;
+  margin-inline: auto;
+  border-top: 5px solid #B8CB9A;
+  background-color: var(--theme-color-background-tertiary);
   display: flex;
-  color: #ffffff;
+  color: var(--theme-color-background-primary);
 }
 
-footer .footer-content {
+#colophon .footer-content {
+  box-sizing: border-box;
   display: flex;
+  flex-wrap: wrap;
   justify-content: space-between;
-  align-items: center;
-  padding: 4rem 0 4rem;
+  align-items: flex-start;
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 32px 32px 160px;
   flex-direction: column;
-  gap: 2rem;
+  gap: 16px;
 }
 
 @media (min-width: 767px) {
-  footer .footer-content{
+  #colophon .footer-content {
     flex-direction: row;
-    padding: 4rem 0 6rem;
-    gap: 0;
   }
 }
 
-.footer-logo img {
-  filter: brightness(0) invert(1);
+#colophon .footer-branding {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+#colophon .footer-link-columns {
+  display: grid;
+  flex: 1 1 0;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  min-width: 0;
+}
+
+#colophon .footer-link-column {
+  min-width: 0;
+}
+
+#colophon .footer-link-column h2 {
+  margin: 0 0 8px;
+  font-family: var(--theme-font-body);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+#colophon .footer-link-list {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+#colophon .footer-link-list li,
+#colophon .footer-link-list li a {
+  color: var(--theme-color-background-primary);
+  font-family: var(--theme-font-body);
+  font-size: 12px;
+  line-height: 1.3;
+}
+
+#colophon .footer-link-list li a {
+  text-decoration: none;
+}
+
+#colophon .footer-link-list li a:hover {
+  color: #B8CB9A;
+}
+
+#colophon #menu-footer {
+  gap: 4px;
+}
+
+#colophon #menu-footer.footer-legal-menu {
+  margin-top: 16px;
+}
+
+@media (max-width: 766.98px) {
+  #colophon {
+    min-height: 0;
+  }
+
+  #colophon .footer-content {
+    padding: 24px 20px 48px;
+  }
+
+  #colophon .footer-link-columns {
+    width: 100%;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 767px) and (max-width: 1099.98px) {
+  #colophon .footer-link-columns {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }

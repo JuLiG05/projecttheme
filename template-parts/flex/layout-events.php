@@ -36,7 +36,6 @@ $events = get_sub_field('events');
         $category = trim((string) ($event['category'] ?? ''));
         $link = $event['button_link'] ?? null;
         $link_url = is_array($link) && !empty($link['url']) ? $link['url'] : '';
-        $link_title = is_array($link) && !empty($link['title']) ? $link['title'] : '';
         $link_target = is_array($link) && !empty($link['target']) ? $link['target'] : '_self';
         $link_rel = $link_target === '_blank' ? 'noopener noreferrer' : '';
         $color_class = $event_index % 2 === 0 ? 'event-card--green' : 'event-card--pink';
@@ -70,7 +69,7 @@ $events = get_sub_field('events');
                      href="<?php echo esc_url($link_url); ?>"
                      target="<?php echo esc_attr($link_target); ?>"
                      rel="<?php echo esc_attr($link_rel); ?>">
-                    <?php echo esc_html($link_title ?: __('infos', 'projecttheme')); ?>
+                    <?php esc_html_e('infos', 'projecttheme'); ?>
                   </a>
                 <?php endif; ?>
               </div>
