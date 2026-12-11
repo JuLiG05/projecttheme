@@ -51,7 +51,7 @@ $events = get_sub_field('events');
 
           <div class="event-card-content">
             <?php if ($title): ?>
-              <h2 class="event-card-title"><?php echo esc_html($title); ?></h2>
+              <h2 class="event-card-title"><?php echo nl2br(esc_html($title)); ?></h2>
             <?php endif; ?>
 
             <?php if ($description): ?>

@@ -1,5 +1,38 @@
 import './menu.js';
 
+const alignEventCardTitles = (grid) => {
+	const titles = Array.from(grid.querySelectorAll('.event-card-title'));
+	const descriptions = Array.from(grid.querySelectorAll('.event-card-description'));
+	titles.forEach((title) => {
+		title.style.minHeight = '';
+	});
+	descriptions.forEach((description) => {
+		description.style.marginTop = '';
+	});
+
+	const visibleTitles = titles.filter((title) => !title.closest('.event-card')?.hidden);
+	const maxHeight = Math.max(0, ...visibleTitles.map((title) => title.getBoundingClientRect().height));
+
+	visibleTitles.forEach((title) => {
+		title.style.minHeight = `${maxHeight}px`;
+	});
+
+	if (maxHeight > 0) {
+		grid.querySelectorAll('.event-card:not([hidden])').forEach((card) => {
+			if (card.querySelector('.event-card-title')) return;
+
+			const description = card.querySelector('.event-card-description');
+			if (description) {
+				description.style.marginTop = `calc(${maxHeight}px + 0.5rem)`;
+			}
+		});
+	}
+};
+
+const alignAllEventCardTitles = () => {
+	document.querySelectorAll('.events-grid').forEach(alignEventCardTitles);
+};
+
 class General {
 	constructor() {
 		this.testVariable = 'script working';
@@ -14,6 +47,9 @@ class General {
 
 document.addEventListener('DOMContentLoaded', () => {
 	new General();
+	alignAllEventCardTitles();
+	window.addEventListener('resize', alignAllEventCardTitles);
+	document.fonts?.ready.then(alignAllEventCardTitles);
 
 	document.querySelectorAll('.events-filter').forEach((filter) => {
 		const grid = filter.parentElement?.querySelector('.events-grid');
@@ -31,6 +67,7 @@ document.addEventListener('DOMContentLoaded', () => {
 			grid.querySelectorAll('.event-card').forEach((card) => {
 				card.hidden = category !== '' && card.dataset.eventCategory !== category;
 			});
+			alignEventCardTitles(grid);
 		});
 	});
 
@@ -60,6 +97,7 @@ document.addEventListener('DOMContentLoaded', () => {
 				const itemCategory = item.dataset.eventCategory ?? item.dataset.filterCategory ?? '';
 				item.hidden = category !== '' && itemCategory !== category;
 			});
+			alignEventCardTitles(grid);
 		});
 	});
 });

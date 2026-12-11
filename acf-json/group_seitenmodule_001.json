@@ -1999,8 +1999,8 @@
                                     "label": "Title",
                                     "name": "title",
                                     "aria-label": "",
-                                    "type": "text",
-                                    "instructions": "",
+                                    "type": "textarea",
+                                    "instructions": "Enter a line break where the title should split across lines.",
                                     "required": 1,
                                     "conditional_logic": 0,
                                     "wrapper": {
@@ -2011,9 +2011,9 @@
                                     "default_value": "",
                                     "maxlength": "",
                                     "allow_in_bindings": 0,
+                                    "rows": 2,
                                     "placeholder": "",
-                                    "prepend": "",
-                                    "append": "",
+                                    "new_lines": "",
                                     "parent_repeater": "field_events_items"
                                 },
                                 {
