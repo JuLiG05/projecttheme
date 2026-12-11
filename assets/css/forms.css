@@ -9,7 +9,7 @@
   gap: 20px;
   padding: 70px clamp(24px, 11.9vw, 161px);
   border-radius: 40px;
-  background-color: #99AD7A;
+  background-color: #899E68;
   color: var(--theme-color-primary);
 }
 

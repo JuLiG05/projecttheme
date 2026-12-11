@@ -3,8 +3,8 @@
   width: min(100%, 1376px);
   min-height: 276px;
   margin-inline: auto;
-  border-top: 5px solid #B8CB9A;
-  background-color: var(--theme-color-background-tertiary);
+  border-top: 5px solid #849B60;
+  background-color: #546B41;
   display: flex;
   color: var(--theme-color-background-primary);
 }
@@ -79,7 +79,7 @@
 }
 
 #colophon .footer-link-list li a:hover {
-  color: #B8CB9A;
+  color: #849B60;
 }
 
 #colophon #menu-footer {
