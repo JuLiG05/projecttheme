@@ -240,13 +240,13 @@
 
 .green-card-link {
   display: inline-flex;
-  width: 76px;
-  height: 72px;
+  width: 56px;
+  height: 56px;
   box-sizing: border-box;
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  padding: 12px;
+  padding: 8px;
   border: 1px solid var(--theme-color-background-primary);
   border-radius: 12px;
   background-color: var(--theme-color-background-primary);
@@ -259,13 +259,13 @@
 }
 
 .green-card-link svg {
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 1.5;
+  stroke-width: 2;
 }
 
 @media (max-width: 767.98px) {
@@ -516,13 +516,13 @@
 
 .pink-card-link {
   display: inline-flex;
-  width: 76px;
-  height: 72px;
+  width: 56px;
+  height: 56px;
   box-sizing: border-box;
   flex-shrink: 0;
   align-items: center;
   justify-content: center;
-  padding: 12px;
+  padding: 8px;
   border: 1px solid var(--theme-color-background-primary);
   border-radius: 12px;
   background-color: var(--theme-color-background-primary);
@@ -535,13 +535,13 @@
 }
 
 .pink-card-link svg {
-  width: 24px;
-  height: 24px;
+  width: 32px;
+  height: 32px;
   fill: none;
   stroke: currentColor;
   stroke-linecap: round;
   stroke-linejoin: round;
-  stroke-width: 1.5;
+  stroke-width: 2;
 }
 
 @media (max-width: 767.98px) {
@@ -632,6 +632,11 @@
 .projecttheme-filter-button.is-active {
   background-color: var(--theme-color-secondary);
   color: #1c1c1c;
+}
+
+.projecttheme-filter-button[data-filter-category=""],
+.events-filter-button[data-event-filter="all"] {
+  color: #FCFCFC;
 }
 
 .events-grid {
@@ -1061,6 +1066,7 @@
   text-align: center;
   padding: 1.25rem 2.5rem;
   white-space: pre-line;
+  overflow-wrap: anywhere;
 }
 
 .frame3-form-card {

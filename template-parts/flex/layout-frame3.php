@@ -1,6 +1,6 @@
 <?php
 $body          = get_sub_field('body');
-$banner_text   = get_sub_field('banner_text');
+$banner_text   = get_sub_field('banner_text', false);
 $heading       = get_sub_field('form_heading');
 $name_label    = get_sub_field('name_label') ?: __('Name', 'projecttheme');
 $email_label   = get_sub_field('email_label') ?: __('E-Mail', 'projecttheme');
