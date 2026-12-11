@@ -17,7 +17,7 @@
   gap: 10px;
   border-radius: 40px 0 0 40px;
   background-color: #99AD7A;
-  color: #FFFAF2;
+  color: #FCFCFC;
   font-family: var(--theme-font-body);
 }
 
@@ -47,7 +47,7 @@
 
 .btn-primary {
   background-color: var(--theme-color-primary);
-  color: #FFFAF2;
+  color: #FCFCFC;
 }
 
 .btn-secondary {
@@ -139,7 +139,7 @@
   position: relative;
   top: 0.25rem;
   margin: 0 0 0.25rem;
-  color: #FFFAF2;
+  color: #FCFCFC;
   font-family: var(--theme-font-heading);
   font-size: 100px;
   line-height: 1;
@@ -148,7 +148,7 @@
 
 .intro-frame-text {
   max-width: 100%;
-  color: #FFFAF2;
+  color: #FCFCFC;
   font-size: 1.25rem;
   line-height: 1.4;
 }
@@ -586,12 +586,20 @@
 
 /*** Events grid ***/
 
+.section.filter:has(+ .section.events) {
+  padding-bottom: 0.5rem !important;
+}
+
+.section.filter + .section.events {
+  padding-top: 0.5rem !important;
+}
+
 .projecttheme-filter {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   gap: 0.5rem;
-  margin-bottom: 1.5rem;
+  margin-bottom: 0.5rem;
 }
 
 .projecttheme-filter-title {
@@ -721,6 +729,7 @@
 .event-card-description {
   margin: 0;
   font-size: 0.875rem;
+  font-weight: 500;
   line-height: 1.25;
 }
 
@@ -746,7 +755,7 @@
 
 .event-card-date {
   background-color: #99AD7A;
-  color: #FFFAF2;
+  color: #FCFCFC;
 }
 
 .event-card-link {
@@ -788,7 +797,7 @@
   padding: 27px 32px 160px;
   border-top: 5px solid #FFFAF2;
   background-color: #546B41;
-  color: #FFFAF2;
+  color: #FCFCFC;
 }
 
 .desktop-module .footer-module-inner {
@@ -822,7 +831,7 @@
   box-sizing: border-box;
   padding: 32px;
   background-color: #546B41;
-  color: #FFFAF2;
+  color: #FCFCFC;
 }
 
 .footer-module-inner {
@@ -846,7 +855,7 @@
   border-radius: 999px;
   padding: 3px 8px;
   background-color: #E24C8D;
-  color: #FFFAF2;
+  color: #FCFCFC;
   font-family: var(--theme-font-body);
   font-size: 0.75rem;
   font-weight: 700;
@@ -855,14 +864,14 @@
 
 .footer-module-brand:hover,
 .footer-module-brand:focus {
-  color: #FFFAF2;
+  color: #FCFCFC;
 }
 
 .footer-module-social {
   display: inline-flex;
   width: 24px;
   height: 24px;
-  color: #FFFAF2;
+  color: #FCFCFC;
 }
 
 .footer-module-social svg {

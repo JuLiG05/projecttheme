@@ -1,6 +1,8 @@
 /*
  * Typography
  */
+@import url("https://use.typekit.net/yqf6wgu.css");
+
 @font-face {
   font-display: swap;
   font-family: "Luckiest Guy";
@@ -19,6 +21,8 @@ body {
 
 body {
   font-family: var(--theme-font-body);
+  font-weight: 400;
+  font-style: normal;
 }
 
 h1,
