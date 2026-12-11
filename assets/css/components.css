@@ -52,7 +52,7 @@
 
 .btn-secondary {
   background-color: var(--theme-color-secondary);
-  color: #E24C8D;
+  color: #C93777;
 }
 
 
@@ -687,7 +687,7 @@
 }
 
 .event-card--pink {
-  background-color: #E24C8D;
+  background-color: #C93777;
 }
 
 .event-card-image {
@@ -858,7 +858,7 @@
 .footer-module-brand {
   border-radius: 999px;
   padding: 3px 8px;
-  background-color: #E24C8D;
+  background-color: #C93777;
   color: #FCFCFC;
   font-family: var(--theme-font-body);
   font-size: 0.75rem;
@@ -923,7 +923,7 @@
 
 .footer-module-links a:hover,
 .footer-module-links a:focus {
-  color: #E24C8D;
+  color: #C93777;
 }
 
 @media (max-width: 767.98px) {
