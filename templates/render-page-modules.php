@@ -24,6 +24,9 @@ while (have_rows('page_modules')) : the_row();
     $opts['container'] = 'none';
     $opts['padding_y'] = '';
   }
+  if (get_row_layout() === 'green') {
+    $opts['container'] = 'none';
+  }
   if (get_row_layout() === 'kachel_gruen') {
     $opts['container'] = 'none';
   }

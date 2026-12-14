@@ -71,3 +71,19 @@
     border-radius: 0;
   }
 }
+
+@media (max-width: 767.98px) {
+  #masthead {
+    height: 70px;
+    padding: 6px 16px;
+  }
+
+  #masthead .site-branding {
+    width: 180px;
+    flex-basis: 180px;
+  }
+
+  #masthead .site-logo {
+    width: 170px;
+  }
+}
