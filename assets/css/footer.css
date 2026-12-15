@@ -1,6 +1,6 @@
 #colophon {
   box-sizing: border-box;
-  width: min(100%, 1376px);
+  width: 100%;
   min-height: 276px;
   margin-inline: auto;
   border-top: 5px solid #849B60;

@@ -22,7 +22,7 @@ $filter_id = 'filter-' . wp_unique_id();
 
   <?php foreach ($items as $item):
     $label = trim((string) ($item['label'] ?? ''));
-    $category = trim((string) ($item['category'] ?? $label));
+    $category = trim((string) ($item['category'] ?? '')) ?: $label;
     if ($label === '') continue;
   ?>
     <button class="projecttheme-filter-button"

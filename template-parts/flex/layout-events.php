@@ -3,29 +3,6 @@ $events = get_sub_field('events');
 ?>
 <div class="events">
   <?php if (!empty($events)): ?>
-    <?php
-    $categories = [];
-    foreach ($events as $event) {
-      $category = trim((string) ($event['category'] ?? ''));
-      if ($category !== '') {
-        $categories[$category] = $category;
-      }
-    }
-    ?>
-
-    <?php if (!empty($categories)): ?>
-      <div class="events-filter" aria-label="<?php esc_attr_e('Events filtern', 'projecttheme'); ?>">
-        <button class="events-filter-button is-active" type="button" data-event-filter="all">
-          <?php esc_html_e('Alle', 'projecttheme'); ?>
-        </button>
-        <?php foreach ($categories as $category): ?>
-          <button class="events-filter-button" type="button" data-event-filter="category" data-category="<?php echo esc_attr($category); ?>">
-            <?php echo esc_html($category); ?>
-          </button>
-        <?php endforeach; ?>
-      </div>
-    <?php endif; ?>
-
     <div class="events-grid">
       <?php foreach ($events as $event_index => $event): ?>
         <?php

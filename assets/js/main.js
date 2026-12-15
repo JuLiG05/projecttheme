@@ -51,26 +51,6 @@ document.addEventListener('DOMContentLoaded', () => {
 	window.addEventListener('resize', alignAllEventCardTitles);
 	document.fonts?.ready.then(alignAllEventCardTitles);
 
-	document.querySelectorAll('.events-filter').forEach((filter) => {
-		const grid = filter.parentElement?.querySelector('.events-grid');
-		if (!grid) return;
-
-		filter.addEventListener('click', (event) => {
-			const button = event.target.closest('.events-filter-button');
-			if (!button) return;
-
-			filter.querySelectorAll('.events-filter-button').forEach((item) => {
-				item.classList.toggle('is-active', item === button);
-			});
-
-			const category = button.dataset.category || '';
-			grid.querySelectorAll('.event-card').forEach((card) => {
-				card.hidden = category !== '' && card.dataset.eventCategory !== category;
-			});
-			alignEventCardTitles(grid);
-		});
-	});
-
 	document.querySelectorAll('.projecttheme-filter').forEach((filter) => {
 		filter.addEventListener('click', (event) => {
 			const button = event.target.closest('.projecttheme-filter-button');
@@ -89,7 +69,11 @@ document.addEventListener('DOMContentLoaded', () => {
 			if (targetSelector) {
 				grid = document.querySelector(targetSelector);
 			} else {
-				grid = filter.parentElement?.querySelector('.events-grid');
+				const section = filter.closest('.section');
+				for (let sibling = section?.nextElementSibling; sibling && !grid; sibling = sibling.nextElementSibling) {
+					grid = sibling.querySelector('.events-grid');
+				}
+				grid ||= filter.parentElement?.querySelector('.events-grid');
 			}
 			if (!grid) return;
 

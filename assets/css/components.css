@@ -651,8 +651,7 @@
   color: #1c1c1c;
 }
 
-.projecttheme-filter-button[data-filter-category=""],
-.events-filter-button[data-event-filter="all"] {
+.projecttheme-filter-button[data-filter-category=""] {
   color: #FCFCFC;
 }
 
@@ -662,27 +661,6 @@
   max-width: 1320px;
   grid-template-columns: repeat(3, 424px);
   gap: 29px 24px;
-}
-
-.events-filter {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.5rem;
-  margin-bottom: 1.5rem;
-}
-
-.events-filter-button {
-  border: 0;
-  border-radius: 999px;
-  padding: 0.4rem 0.9rem;
-  background-color: var(--theme-color-primary);
-  color: var(--theme-color-background-primary);
-  font-size: 0.875rem;
-  cursor: pointer;
-}
-
-.events-filter-button.is-active {
-  background-color: var(--theme-color-secondary);
 }
 
 .event-card {
